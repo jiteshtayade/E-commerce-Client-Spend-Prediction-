@@ -1,11 +1,59 @@
-Linear Regression Training Project: Ecommerce Clients
-What is the objective of the project?
-This is a training project. This means that the data is not real and the project is for education purposes only. We suppose that a company is trying to decide whether to focus their efforts on their mobile app experience or their website. We are here to help them make a data-driven decision.
+Linear Regression Training Project: E-commerce Clients
+Project Objective
 
-What is the data in the project ?
-In this project we work with a dataset available on Kaggle. The data includes information about customers of an e-commerce website, including the following:
+This is a training and learning project created to understand how linear regression can be used to support data-driven business decisions.
 
-Avg. Session Length: Average session of in-store style advice sessions.
-Time on App: Average time spent on App in minutes
-Time on Website: Average time spent on Website in minutes
-Length of Membership: How many years the customer has been a member. Note that all the personal information is not real.
+In this project, we assume an e-commerce company wants to decide where to focus its improvement efforts — on the mobile app or the website.
+The goal is to analyze customer behavior data and identify which factors have the strongest impact on yearly spending.
+
+Dataset Description
+
+The dataset used in this project is taken from Kaggle and is synthetic (not real customer data).
+It contains information related to customer activity on an e-commerce platform.
+
+Key features in the dataset:
+
+Avg. Session Length – Average duration of in-store style advice sessions
+
+Time on App – Average time spent on the mobile app (in minutes)
+
+Time on Website – Average time spent on the website (in minutes)
+
+Length of Membership – Number of years the customer has been a member
+
+Approach
+
+Explored the dataset to understand feature distributions and relationships
+
+Performed basic data checks and preparation for modeling
+
+Built a Linear Regression model to predict yearly customer spending
+
+Analyzed model coefficients to understand the impact of each feature
+
+Key Insights
+
+Length of Membership has the strongest impact on yearly spending
+
+Time spent on the mobile app shows a stronger influence compared to the website
+
+Time on Website has very little correlation with customer spending
+
+These results suggest that improving the mobile app experience and focusing on long-term customer retention may provide better returns than investing heavily in the website.
+
+Tools & Technologies Used
+
+Python
+
+pandas, numpy
+
+matplotlib, seaborn
+
+scikit-learn
+
+Jupyter Notebook
+
+Disclaimer
+
+This project is created only for educational and training purposes.
+The dataset is not real, and the conclusions are based on a simplified scenario.
